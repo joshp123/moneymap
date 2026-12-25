@@ -169,3 +169,7 @@ The US land and building scores retain the split study's held-out even-numbered 
 ## Licence and credits
 
 The code is under the [MIT licence](LICENSE). The page is adapted from Tom Forth's [Population around a point](https://www.tomforth.co.uk/circlepopulations/), under CC BY 4.0. The data comes from many publishers, each with its own licence and required attribution; the stop layers derive from OpenStreetMap and are available under the ODbL. All are listed in [Credits and licences](docs/methodology.md#credits-and-licences).
+
+---
+
+[For AI agents](https://jjpcodes.com/agents/moneymap/)
